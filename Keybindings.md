@@ -1,0 +1,8 @@
+- k/j or UpArrow/DownArrow: Scroll up/down
+- f/b or PgDn/PgUp: Scroll page down/up
+- g/G: Go to start/end of document
+- t: Toggle table of contents
+- /: Search
+- n/N: Next/previous search result
+- q: Quit
+- ?: Toggle help
