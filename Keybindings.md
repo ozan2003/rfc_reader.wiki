@@ -4,5 +4,6 @@
 - t: Toggle table of contents
 - /: Search
 - n/N: Next/previous search result
+- Esc: Reset search highlights
 - q: Quit
 - ?: Toggle help
