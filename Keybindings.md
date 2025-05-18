@@ -2,7 +2,8 @@
 - f/b or PgDn/PgUp: Scroll page down/up
 - g/G: Go to start/end of document
 - t: Toggle table of contents
-- w/s: Navigate TOC up/down
+- w/s: Navigate ToC up/down
+- Enter: Jump to ToC entry
 - /: Search
 - n/N: Next/previous search result
 - Esc: Reset search highlights
